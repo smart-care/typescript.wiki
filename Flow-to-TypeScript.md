@@ -1,1 +1,0 @@
-For more information about Syntax differences between Flow and TypeScript, see [2019-05-01: Flow to TypeScript](https://www.notion.so/smartcare/2019-05-01-Flow-to-TypeScript-4766c1dbf4cb458d8072d38d0502f93d) tech talk notes in Notion.
